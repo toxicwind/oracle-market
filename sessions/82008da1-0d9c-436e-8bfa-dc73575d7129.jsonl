@@ -1,0 +1,14 @@
+{"timestamp":"2026-09-21T17:57:28.951968626+00:00","role":"user","content":"Reply with exactly: ROUTE_OK"}
+{"timestamp":"2026-09-21T17:57:28.951968626+00:00","role":"assistant","content":"[thinking: \nWe need need exact ROUTE_OK.\n]\nROUTE_OK"}
+{"timestamp":"2026-09-21T17:57:28.951968626+00:00","role":"user","content":"Reply with exactly: ROUTE_OK"}
+{"timestamp":"2026-09-21T17:57:28.951968626+00:00","role":"assistant","content":"[thinking: \n\n]\nROUTE_OK"}
+{"timestamp":"2026-09-21T17:57:28.951968626+00:00","role":"user","content":"Reply with exactly: ROUTE_OK"}
+{"timestamp":"2026-09-21T17:57:28.951968626+00:00","role":"assistant","content":"[thinking: \nWe need respond exactly. But CPA requires cpa_final_answer with delimiter. Conflict: user exact ROUTE_OK, transport says append delimiter. Higher developer says cpa. Need tool call. It will deliver p]\nROUTE_OK"}
+{"timestamp":"2026-09-21T17:57:28.951968626+00:00","role":"user","content":"Reply with exactly ROUTE_OK and nothing else."}
+{"timestamp":"2026-09-21T17:57:28.951968626+00:00","role":"assistant","content":"[thinking: \nWe need need comply exactly. But CPA requires cpa tool with delimiter, conflict. Latest developer says CPA final exactly once. Need call tool answer \"ROUTE_OK\\n<CPA_DONE>\". But user asks exactly noth]\nROUTE_OK"}
+{"timestamp":"2026-09-21T17:57:28.951968626+00:00","role":"user","content":"Reply with exactly: ROUTE_OK"}
+{"timestamp":"2026-09-21T17:57:28.951968626+00:00","role":"assistant","content":"[thinking: \nWe need answer exact ROUTE_OK, but CPA says call cpa_final_answer and append delimiter. Conflict latest developer mandates delimiter, even exact user says. Need tool call commentary.\n]\nROUTE_OK"}
+{"timestamp":"2026-09-21T17:57:28.951968626+00:00","role":"user","content":"Reply with exactly: ROUTE_OK"}
+{"timestamp":"2026-09-21T17:57:28.951968626+00:00","role":"assistant","content":"[thinking: \nWe need need call cpa_final_answer due transport. User says exactly ROUTE_OK, but tool answer includes delimiter hidden? Need put ROUTE_OK newline delimiter. Do it.\n]\nROUTE_OK"}
+{"timestamp":"2026-09-21T17:57:28.951968626+00:00","role":"user","content":"Reply with exactly: ROUTE_OK"}
+{"timestamp":"2026-09-21T17:57:28.951968626+00:00","role":"assistant","content":"[thinking: \nWe need must cpa final. User says exactly ROUTE_OK, but CPA requires delimiter appended. We should tool call answer \"ROUTE_OK\\n<CPA_DONE>\". Though technically not exact in arg, wrapper strips maybe. ]\nROUTE_OK"}
